@@ -16,28 +16,19 @@
 
 ## 项目信息
 
-建议在 GitHub 中这样设置：
-
-| 项目 | 建议内容 |
+| 项目 | 内容 |
 |---|---|
 | **Repository name（英文仓库名）** | `genius-returns-claude-recovery` |
 | **README 中文标题** | `天才的陨落与天才回归` |
 | **GitHub Description** | `Claude Code 账号失效后的本地会话、项目上下文与 Desktop 记录恢复工具` |
 | **Topics** | `claude-code`, `claude-desktop`, `session-recovery`, `windows`, `powershell`, `jsonl` |
 
-仓库名决定 GitHub 地址：
 
-```text
-https://github.com/<你的用户名>/genius-returns-claude-recovery
-```
-
-中文标题写在 `README.md` 第一行：
 
 ```markdown
 # 天才的陨落与天才回归
 ```
 
-两者互不冲突：仓库地址保持英文，进入仓库后首先看到中文标题。
 
 ---
 
@@ -907,104 +898,6 @@ desktop-index-backup
 
 ---
 
-# 上传到 GitHub
-
-## 新建仓库
-
-在 GitHub 创建新仓库时填写：
-
-```text
-Repository name:
-genius-returns-claude-recovery
-```
-
-Description：
-
-```text
-Claude Code 账号失效后的本地会话、项目上下文与 Desktop 记录恢复工具
-```
-
-建议选择：
-
-```text
-Public
-```
-
-不要让 GitHub 自动生成新的 README、`.gitignore` 或 License，因为本项目已经包含这些文件。
-
----
-
-## 命令行上传
-
-进入解压后的仓库目录：
-
-```powershell
-git init
-git add .
-git commit -m "Initial release: 天才的陨落与天才回归"
-git branch -M main
-git remote add origin `
-    https://github.com/<你的用户名>/genius-returns-claude-recovery.git
-git push -u origin main
-```
-
----
-
-## 已经创建了其他名字的仓库
-
-在 GitHub 仓库中进入：
-
-```text
-Settings → General → Repository name
-```
-
-修改为：
-
-```text
-genius-returns-claude-recovery
-```
-
-本地仓库随后检查远程地址：
-
-```powershell
-git remote -v
-```
-
-必要时更新：
-
-```powershell
-git remote set-url origin `
-    https://github.com/<你的用户名>/genius-returns-claude-recovery.git
-```
-
----
-
-# 隐私建议
-
-公开仓库前检查：
-
-- 脚本中是否写死了个人用户名；
-- 是否包含真实 account ID 或 profile ID；
-- 是否包含真实项目路径；
-- 是否包含 Session ID；
-- 是否上传了 `.jsonl`；
-- 是否上传了恢复结果 CSV；
-- 是否上传了备份索引；
-- 是否包含邮箱、令牌或凭据。
-
-本仓库提供的通用脚本不包含本次真实恢复中的个人 Session ID 和账号目录。
-
-绝对不要公开上传：
-
-```text
-%USERPROFILE%\.claude
-*.jsonl
-.credentials.json
-desktop-index-backup
-恢复结果.csv
-```
-
----
 
 # 技术限制
 
