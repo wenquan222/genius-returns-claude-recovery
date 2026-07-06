@@ -1,0 +1,6 @@
+*.csv
+*.log
+Claude-Session-Recovery-*/
+desktop-index-backup/
+.DS_Store
+Thumbs.db
